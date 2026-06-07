@@ -1,0 +1,311 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "name": "工位 A01",
+      "type": "desk",
+      "capacity": 1,
+      "location": "1F-A区",
+      "hourly_rate": 20,
+      "daily_rate": 150,
+      "monthly_rate": 1800,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.602Z"
+    },
+    {
+      "id": 2,
+      "name": "工位 A02",
+      "type": "desk",
+      "capacity": 1,
+      "location": "1F-A区",
+      "hourly_rate": 20,
+      "daily_rate": 150,
+      "monthly_rate": 1800,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 3,
+      "name": "工位 A03",
+      "type": "desk",
+      "capacity": 1,
+      "location": "1F-A区",
+      "hourly_rate": 20,
+      "daily_rate": 150,
+      "monthly_rate": 1800,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 4,
+      "name": "工位 B01",
+      "type": "desk",
+      "capacity": 1,
+      "location": "1F-B区",
+      "hourly_rate": 25,
+      "daily_rate": 180,
+      "monthly_rate": 2200,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 5,
+      "name": "会议室 金星",
+      "type": "meeting",
+      "capacity": 8,
+      "location": "2F",
+      "hourly_rate": 80,
+      "daily_rate": 600,
+      "monthly_rate": 0,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 6,
+      "name": "会议室 火星",
+      "type": "meeting",
+      "capacity": 12,
+      "location": "2F",
+      "hourly_rate": 120,
+      "daily_rate": 900,
+      "monthly_rate": 0,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 7,
+      "name": "电话亭 1",
+      "type": "phone",
+      "capacity": 1,
+      "location": "1F",
+      "hourly_rate": 15,
+      "daily_rate": 100,
+      "monthly_rate": 0,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    },
+    {
+      "id": 8,
+      "name": "电话亭 2",
+      "type": "phone",
+      "capacity": 1,
+      "location": "2F",
+      "hourly_rate": 15,
+      "daily_rate": 100,
+      "monthly_rate": 0,
+      "description": "",
+      "status": "active",
+      "created_at": "2026-06-06T17:24:40.604Z"
+    }
+  ],
+  "members": [
+    {
+      "id": 1,
+      "type": "individual",
+      "name": "张三",
+      "email": "zhangsan@x.com",
+      "phone": "13800000001",
+      "company": "",
+      "points": 500,
+      "access_level": 2,
+      "status": "active",
+      "expire_date": null,
+      "join_date": "2026-06-06"
+    },
+    {
+      "id": 2,
+      "type": "individual",
+      "name": "李四",
+      "email": "lisi@x.com",
+      "phone": "13800000002",
+      "company": "",
+      "points": 200,
+      "access_level": 1,
+      "status": "active",
+      "expire_date": null,
+      "join_date": "2026-06-06"
+    },
+    {
+      "id": 3,
+      "type": "individual",
+      "name": "王五",
+      "email": "wangwu@x.com",
+      "phone": "13800000003",
+      "company": "",
+      "points": 0,
+      "access_level": 1,
+      "status": "active",
+      "expire_date": null,
+      "join_date": "2026-06-06"
+    },
+    {
+      "id": 4,
+      "type": "enterprise",
+      "name": "Alpha 科技",
+      "company": "Alpha 科技有限公司",
+      "email": "hr@alpha.com",
+      "phone": "010-10001",
+      "points": 2000,
+      "access_level": 3,
+      "status": "active",
+      "expire_date": null,
+      "join_date": "2026-06-06"
+    },
+    {
+      "id": 5,
+      "type": "enterprise",
+      "name": "Beta 工作室",
+      "company": "Beta Studio",
+      "email": "contact@beta.com",
+      "phone": "010-10002",
+      "points": 800,
+      "access_level": 2,
+      "status": "active",
+      "expire_date": null,
+      "join_date": "2026-06-06"
+    }
+  ],
+  "point_packages": [
+    {
+      "id": 1,
+      "member_id": 1,
+      "name": "新手包",
+      "points": 500,
+      "price": 500,
+      "expire_date": "2026-12-04",
+      "created_at": "2026-06-06T17:24:40.605Z"
+    },
+    {
+      "id": 2,
+      "member_id": 4,
+      "name": "企业季度包",
+      "points": 2000,
+      "price": 2000,
+      "expire_date": "2026-09-05",
+      "created_at": "2026-06-06T17:24:40.605Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "resource_id": 1,
+      "member_id": 1,
+      "start_time": "2026-06-07 09:00:00",
+      "end_time": "2026-06-07 12:00:00",
+      "billing_unit": "hour",
+      "quantity": 3,
+      "total_cost": 60,
+      "points_used": 0,
+      "status": "confirmed",
+      "cancel_reason": null,
+      "created_at": "2026-06-06T17:24:40.608Z"
+    },
+    {
+      "id": 2,
+      "resource_id": 5,
+      "member_id": 4,
+      "start_time": "2026-06-07 10:00:00",
+      "end_time": "2026-06-07 12:00:00",
+      "billing_unit": "hour",
+      "quantity": 2,
+      "total_cost": 160,
+      "points_used": 0,
+      "status": "confirmed",
+      "cancel_reason": null,
+      "created_at": "2026-06-06T17:24:40.608Z"
+    },
+    {
+      "id": 3,
+      "resource_id": 2,
+      "member_id": 2,
+      "start_time": "2026-06-06 09:00:00",
+      "end_time": "2026-06-06 17:00:00",
+      "billing_unit": "day",
+      "quantity": 1,
+      "total_cost": 150,
+      "points_used": 0,
+      "status": "confirmed",
+      "cancel_reason": null,
+      "created_at": "2026-06-06T17:24:40.608Z"
+    },
+    {
+      "id": 4,
+      "resource_id": 7,
+      "member_id": 3,
+      "start_time": "2026-06-05 14:00:00",
+      "end_time": "2026-06-05 15:00:00",
+      "billing_unit": "hour",
+      "quantity": 1,
+      "total_cost": 15,
+      "points_used": 0,
+      "status": "confirmed",
+      "cancel_reason": null,
+      "created_at": "2026-06-06T17:24:40.608Z"
+    },
+    {
+      "id": 5,
+      "resource_id": 1,
+      "member_id": 1,
+      "start_time": "2026-06-02 09:00:00",
+      "end_time": "2026-06-02 13:00:00",
+      "billing_unit": "hour",
+      "quantity": 4,
+      "total_cost": 80,
+      "points_used": 0,
+      "status": "confirmed",
+      "cancel_reason": null,
+      "created_at": "2026-06-06T17:24:40.610Z"
+    }
+  ],
+  "bills": [],
+  "bill_items": [],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "欢迎入驻",
+      "content": "感谢您选择我们的共享办公空间，祝您工作愉快！",
+      "priority": "high",
+      "created_at": "2026-06-06T17:24:40.610Z"
+    },
+    {
+      "id": 2,
+      "title": "咖啡吧新饮品",
+      "content": "本周咖啡吧新上架桂花拿铁，欢迎品尝。",
+      "priority": "normal",
+      "created_at": "2026-06-06T17:24:40.610Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "AI 产品沙龙",
+      "description": "与行业专家探讨 AI 产品的落地实践",
+      "location": "2F 多功能厅",
+      "start_time": "2026-06-10 14:00:40",
+      "end_time": "2026-06-10 17:00:40",
+      "capacity": 40,
+      "registered_count": 0,
+      "created_at": "2026-06-06T17:24:40.610Z"
+    }
+  ],
+  "event_registrations": [],
+  "visitors": [
+    {
+      "id": 1,
+      "name": "访客赵六",
+      "phone": "13900000001",
+      "company": "客户公司",
+      "host_member_id": 1,
+      "purpose": "商务洽谈",
+      "check_in": "2026-06-06 17:24:40",
+      "check_out": null
+    }
+  ]
+}
